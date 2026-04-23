@@ -207,4 +207,22 @@
   .metricValue, .percentTextGreen, .percentTextBlue, .percentTextYellow, .percentTextPurple {
     font-size: 2.5rem !important;
   }
+
+  .bottomSection {
+    flex-direction: column !important;
+    gap: 2rem;
+  }
+
+  .cardsRight {
+    width: 100% !important;
+  }
+
+  .connector {
+    display: none !important;
+  }
+
+  .cardDesc {
+    margin-left: 0 !important;
+    margin-top: 0.5rem;
+  }
 }

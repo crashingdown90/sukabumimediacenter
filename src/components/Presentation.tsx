@@ -29,11 +29,10 @@ import Slide23 from "./slides/Slide23";
 import Slide24 from "./slides/Slide24";
 import Slide25 from "./slides/Slide25";
 import Slide26 from "./slides/Slide26";
-import Slide27 from "./slides/Slide27";
 import Slide28 from "./slides/Slide28";
 
-const TOTAL_SLIDES = 26; // The design shows X OF 26
-const IMPLEMENTED_SLIDES = 26;
+const TOTAL_SLIDES = 25; // The design shows X OF 25
+const IMPLEMENTED_SLIDES = 25;
 
 const slides = [
   // BAB 1: Pendahuluan & Landasan Utama
@@ -65,7 +64,6 @@ const slides = [
   <Slide6 key="6" />,
   <Slide14 key="14" />,
   <Slide15 key="15" />,
-  <Slide27 key="27" />,
   <Slide5 key="5" />,
   <Slide16 key="16" />,
   <Slide23 key="23" />,
