@@ -1,0 +1,358 @@
+.slideContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 1rem 4rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 1100px;
+  padding: 3rem 4rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* subtle grid pattern on the card itself */
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--color-secondary);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 0.1em;
+}
+
+.flowchart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+/* Top Level */
+.nodeTop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.badgeTop {
+  background: linear-gradient(135deg, #e11d48, #be123c);
+  border-radius: 30px;
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 20px rgba(225, 29, 72, 0.2);
+}
+
+.badgeTopText {
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.badgeTopTitle {
+  font-weight: 800;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.badgeTopSubtitle {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  opacity: 0.9;
+}
+
+/* Org Chart Top Connector */
+.connectorTop {
+  position: relative;
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.lineVertStart {
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 15px;
+  background-color: #cbd5e1;
+}
+
+.lineHorizTop {
+  position: absolute;
+  top: 15px;
+  width: 50%;
+  height: 2px;
+  background-color: #cbd5e1;
+}
+
+.lineVertDropLeft {
+  position: absolute;
+  top: 15px;
+  left: 25%;
+  width: 2px;
+  height: 15px;
+  background-color: #cbd5e1;
+}
+
+.lineVertDropRight {
+  position: absolute;
+  top: 15px;
+  right: 25%;
+  width: 2px;
+  height: 15px;
+  background-color: #cbd5e1;
+}
+
+/* Middle Level */
+.middleLevel {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.nodeBoxLeft, .nodeBoxRight {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 45%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.nodeBoxLeft {
+  border-left: 4px solid #e11d48;
+}
+
+.nodeBoxRight {
+  border-left: 4px solid #d97706;
+}
+
+.boxHeaderLeft, .boxHeaderRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.iconCircleLeft {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(225, 29, 72, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconCircleRight {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(217, 119, 6, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconLeft { color: #e11d48; }
+.iconRight { color: #d97706; }
+
+.boxTitleLeft {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #e11d48;
+}
+
+.boxTitleRight {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #d97706;
+}
+
+.boxDesc {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.middleConnector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10%;
+}
+
+.arrowCircle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  z-index: 3;
+}
+
+/* Bottom Connector Merge */
+.connectorBottom {
+  position: relative;
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.lineVertStartLeft {
+  position: absolute;
+  top: 0;
+  left: 25%;
+  width: 2px;
+  height: 15px;
+  background-color: #cbd5e1;
+}
+
+.lineVertStartRight {
+  position: absolute;
+  top: 0;
+  right: 25%;
+  width: 2px;
+  height: 15px;
+  background-color: #cbd5e1;
+}
+
+.lineHorizBottom {
+  position: absolute;
+  top: 15px;
+  width: 50%;
+  height: 2px;
+  background-color: #cbd5e1;
+}
+
+.lineVertDropCenter {
+  position: absolute;
+  top: 15px;
+  width: 2px;
+  height: 15px;
+  background-color: #cbd5e1;
+}
+
+/* Bottom Level */
+.nodeBoxBottom {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 80%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+  border-top: 4px solid var(--color-secondary);
+}
+
+.boxHeaderBottom {
+  margin-bottom: 0.5rem;
+}
+
+.iconBottom { color: var(--color-secondary); }
+
+.boxTitleBottom {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.boxDescCenter {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+  .slideContainer {
+    padding: 0 1rem;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    overflow-y: auto;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .title {
+    font-size: 2rem !important;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .header {
+    margin-bottom: 2rem !important;
+  }
+
+  .cardsGrid, .contentGrid, .statsGrid, .stagesContainer, .phasesGrid {
+    grid-template-columns: 1fr !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .card, .glassCard, .stageCard {
+    padding: 1.5rem !important;
+    width: 100% !important;
+  }
+  
+  .timelineLine {
+    display: none !important;
+  }
+  
+  .arrowIcon {
+    transform: rotate(90deg);
+    margin: 1rem auto !important;
+  }
+  
+  .metricValue, .percentTextGreen, .percentTextBlue, .percentTextYellow, .percentTextPurple {
+    font-size: 2.5rem !important;
+  }
+}

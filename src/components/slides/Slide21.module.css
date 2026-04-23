@@ -1,0 +1,169 @@
+.slideContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 1400px;
+  justify-content: center;
+  align-items: center;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.badgeLine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+  background: rgba(13, 148, 136, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 1px solid rgba(13, 148, 136, 0.2);
+}
+
+.badgeText {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-primary-light);
+  letter-spacing: 0.15em;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--color-secondary);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  max-width: 1000px;
+  line-height: 1.5;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+.glassCard {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 20px;
+  padding: 1.5rem 2rem;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.glassCard:hover {
+  transform: translateY(-5px);
+  background: var(--color-surface-hover);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.iconWrapperGreen { background: rgba(16, 185, 129, 0.1); border-radius: 12px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+.iconWrapperBlue { background: rgba(59, 130, 246, 0.1); border-radius: 12px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+.iconWrapperYellow { background: rgba(245, 158, 11, 0.1); border-radius: 12px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+.iconWrapperPurple { background: rgba(139, 92, 246, 0.1); border-radius: 12px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+
+.iconGreen { color: #10b981; }
+.iconBlue { color: #3b82f6; }
+.iconYellow { color: #f59e0b; }
+.iconPurple { color: #8b5cf6; }
+
+.cardTitle {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.list li {
+  font-size: 0.85rem;
+  color: var(--color-text);
+  line-height: 1.4;
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.list li::before {
+  content: '•';
+  color: var(--color-primary-light);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+  .slideContainer {
+    padding: 0 1rem;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    overflow-y: auto;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .title {
+    font-size: 2rem !important;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .header {
+    margin-bottom: 2rem !important;
+  }
+
+  .cardsGrid, .contentGrid, .statsGrid, .stagesContainer, .phasesGrid {
+    grid-template-columns: 1fr !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .card, .glassCard, .stageCard {
+    padding: 1.5rem !important;
+    width: 100% !important;
+  }
+  
+  .timelineLine {
+    display: none !important;
+  }
+  
+  .arrowIcon {
+    transform: rotate(90deg);
+    margin: 1rem auto !important;
+  }
+  
+  .metricValue, .percentTextGreen, .percentTextBlue, .percentTextYellow, .percentTextPurple {
+    font-size: 2.5rem !important;
+  }
+}

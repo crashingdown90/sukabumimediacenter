@@ -1,0 +1,182 @@
+.slideContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 1200px;
+  justify-content: center;
+  align-items: center;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.badgeText {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-warning);
+  letter-spacing: 0.15em;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 2.8rem;
+  color: var(--color-secondary);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  width: 100%;
+  text-align: left;
+}
+
+.card {
+  background-color: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid var(--color-primary-light);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.iconWrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+}
+
+.cardTitle {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+}
+
+.cardDesc {
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  line-height: 1.5;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.statusWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-primary-light);
+}
+
+.statusText {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-text);
+  letter-spacing: 0.1em;
+}
+
+.tagBadge {
+  background-color: var(--color-secondary);
+  color: var(--color-primary-light);
+  font-family: monospace;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+  .slideContainer {
+    padding: 0 1rem;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    overflow-y: auto;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .title {
+    font-size: 2rem !important;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .header {
+    margin-bottom: 2rem !important;
+  }
+
+  .cardsGrid, .contentGrid, .statsGrid, .stagesContainer, .phasesGrid {
+    grid-template-columns: 1fr !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .card, .glassCard, .stageCard {
+    padding: 1.5rem !important;
+    width: 100% !important;
+  }
+  
+  .timelineLine {
+    display: none !important;
+  }
+  
+  .arrowIcon {
+    transform: rotate(90deg);
+    margin: 1rem auto !important;
+  }
+  
+  .metricValue, .percentTextGreen, .percentTextBlue, .percentTextYellow, .percentTextPurple {
+    font-size: 2.5rem !important;
+  }
+}

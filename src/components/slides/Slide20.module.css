@@ -1,0 +1,238 @@
+.slideContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 1400px;
+  justify-content: center;
+  align-items: center;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 4rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.badgeLine {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.dotGreen { width: 12px; height: 4px; background-color: #10b981; border-radius: 2px; }
+.dotBlue { width: 12px; height: 4px; background-color: #3b82f6; border-radius: 2px; }
+.dotOrange { width: 12px; height: 4px; background-color: #f59e0b; border-radius: 2px; }
+.dotPurple { width: 12px; height: 4px; background-color: #8b5cf6; border-radius: 2px; }
+
+.badgeText {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #3b82f6; /* Blue base */
+  letter-spacing: 0.15em;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 3.5rem;
+  color: var(--color-secondary);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  max-width: 1100px;
+  line-height: 1.6;
+}
+
+.timelineContainer {
+  width: 100%;
+  position: relative;
+  padding-top: 2rem;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 45px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 4px;
+  display: flex;
+  z-index: 1;
+}
+
+.lineSegmentGreenBlue { flex: 1; background: linear-gradient(to right, #10b981, #3b82f6); }
+.lineSegmentBlueOrange { flex: 1; background: linear-gradient(to right, #3b82f6, #f59e0b); }
+.lineSegmentOrangePurple { flex: 1; background: linear-gradient(to right, #f59e0b, #8b5cf6); }
+
+
+.phasesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.phaseColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.yearBadge {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: white;
+  border: 4px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--color-secondary);
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.borderGreen { border-color: #10b981; }
+.borderBlue { border-color: #3b82f6; }
+.borderOrange { border-color: #f59e0b; }
+.borderPurple { border-color: #8b5cf6; }
+
+.card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2.5rem 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  position: relative;
+  width: 100%;
+  border-left: 4px solid;
+  flex-grow: 1;
+}
+
+.cardGreen { border-left-color: #10b981; }
+.cardBlue { border-left-color: #3b82f6; }
+.cardOrange { border-left-color: #f59e0b; }
+.cardPurple { border-left-color: #8b5cf6; }
+
+.phaseLabel {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.textGreen { color: #10b981; }
+.textBlue { color: #3b82f6; }
+.textOrange { color: #f59e0b; }
+.textPurple { color: #8b5cf6; }
+
+.cardTitle {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--color-secondary);
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.titleLine {
+  width: 30px;
+  height: 3px;
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.bgGreen { background-color: #10b981; }
+.bgBlue { background-color: #3b82f6; }
+.bgOrange { background-color: #f59e0b; }
+.bgPurple { background-color: #8b5cf6; }
+
+.cardDesc {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.cardCorner {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  border-top: 2px solid;
+  border-left: 2px solid;
+  border-radius: 4px 0 0 0;
+  opacity: 0.3;
+}
+
+.cornerGreen { border-color: #10b981; }
+.cornerBlue { border-color: #3b82f6; }
+.cornerOrange { border-color: #f59e0b; }
+.cornerPurple { border-color: #8b5cf6; }
+
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+  .slideContainer {
+    padding: 0 1rem;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    overflow-y: auto;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .title {
+    font-size: 2rem !important;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .header {
+    margin-bottom: 2rem !important;
+  }
+
+  .cardsGrid, .contentGrid, .statsGrid, .stagesContainer, .phasesGrid {
+    grid-template-columns: 1fr !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .card, .glassCard, .stageCard {
+    padding: 1.5rem !important;
+    width: 100% !important;
+  }
+  
+  .timelineLine {
+    display: none !important;
+  }
+  
+  .arrowIcon {
+    transform: rotate(90deg);
+    margin: 1rem auto !important;
+  }
+  
+  .metricValue, .percentTextGreen, .percentTextBlue, .percentTextYellow, .percentTextPurple {
+    font-size: 2.5rem !important;
+  }
+}

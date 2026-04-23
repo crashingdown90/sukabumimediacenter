@@ -1,0 +1,221 @@
+.slideContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 1400px;
+  justify-content: center;
+  align-items: center;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.badgeLine {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.line {
+  width: 40px;
+  height: 3px;
+  background-color: #d97706;
+}
+
+.badgeText {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #d97706;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--color-secondary);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  max-width: 1100px;
+  line-height: 1.5;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+.card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.02);
+}
+
+.cardTopBorder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 4px;
+}
+
+.borderPurple { background-color: #8b5cf6; }
+.borderOrange { background-color: #f59e0b; }
+.borderGreen { background-color: #10b981; }
+.borderBlue { background-color: #3b82f6; }
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.iconWrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bgPurple { background-color: rgba(139, 92, 246, 0.1); }
+.bgOrange { background-color: rgba(245, 158, 11, 0.1); }
+.bgGreen { background-color: rgba(16, 185, 129, 0.1); }
+.bgBlue { background-color: rgba(59, 130, 246, 0.1); }
+
+.iconPurple { color: #8b5cf6; }
+.iconOrange { color: #f59e0b; }
+.iconGreen { color: #10b981; }
+.iconBlue { color: #3b82f6; }
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+  line-height: 1.3;
+}
+
+.cardDesc {
+  font-size: 0.85rem;
+  color: var(--color-text);
+  line-height: 1.5;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.parametricBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-top: 1px dashed #e2e8f0;
+  padding-top: 0.75rem;
+}
+
+.parametricLabel {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #10b981;
+  letter-spacing: 0.1em;
+}
+
+.borderPurple ~ .parametricBox .parametricLabel { color: #8b5cf6; }
+.borderOrange ~ .parametricBox .parametricLabel { color: #f59e0b; }
+.borderGreen ~ .parametricBox .parametricLabel { color: #10b981; }
+.borderBlue ~ .parametricBox .parametricLabel { color: #3b82f6; }
+
+
+.parametricContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.parametricKey {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-light);
+}
+
+.parametricValue {
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: var(--color-secondary);
+}
+
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+  .slideContainer {
+    padding: 0 1rem;
+    justify-content: flex-start;
+    padding-top: 2rem;
+    overflow-y: auto;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .title {
+    font-size: 2rem !important;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .header {
+    margin-bottom: 2rem !important;
+  }
+
+  .cardsGrid, .contentGrid, .statsGrid, .stagesContainer, .phasesGrid {
+    grid-template-columns: 1fr !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .card, .glassCard, .stageCard {
+    padding: 1.5rem !important;
+    width: 100% !important;
+  }
+  
+  .timelineLine {
+    display: none !important;
+  }
+  
+  .arrowIcon {
+    transform: rotate(90deg);
+    margin: 1rem auto !important;
+  }
+  
+  .metricValue, .percentTextGreen, .percentTextBlue, .percentTextYellow, .percentTextPurple {
+    font-size: 2.5rem !important;
+  }
+}
